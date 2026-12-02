@@ -1,261 +1,261 @@
 {
   "cfg": {
-    "basho": "Kyushu 2026",
-    "refBasho": "Aki 2026",
-    "phase": "scored",
+    "basho": "Hatsu 2027",
+    "refBasho": "Kyushu 2026",
+    "phase": "open",
     "sheetEditUrl": "",
     "csvUrl": "",
-    "lockNote": "Reveals when the Kyushu banzuke is announced."
+    "lockNote": "Reveals when the Hatsu banzuke is announced."
   },
   "roster": [
     {
       "n": "Onosato",
       "r": "Yokozuna",
-      "rec": "12–3",
+      "rec": "13–2",
       "kk": "KK"
     },
     {
       "n": "Hoshoryu",
       "r": "Yokozuna",
-      "rec": "—",
-      "kk": ""
+      "rec": "9–6",
+      "kk": "KK"
     },
     {
       "n": "Kirishima",
       "r": "Ozeki",
-      "rec": "8–7",
+      "rec": "10–5",
       "kk": "KK"
     },
     {
       "n": "Aonishiki",
       "r": "Ozeki",
-      "rec": "11–4",
-      "kk": "KK"
+      "rec": "7–8",
+      "kk": "MK"
     },
     {
       "n": "Kotozakura",
       "r": "Ozeki",
-      "rec": "9–6",
+      "rec": "8–7",
       "kk": "KK"
     },
     {
       "n": "Atamifuji",
       "r": "Sekiwake",
-      "rec": "8–7",
+      "rec": "11–4",
       "kk": "KK"
     },
     {
       "n": "Fujinokawa",
       "r": "Sekiwake",
-      "rec": "11–4",
-      "kk": "KK"
-    },
-    {
-      "n": "Daieisho",
-      "r": "Komusubi",
-      "rec": "5–10",
-      "kk": "MK"
-    },
-    {
-      "n": "Hakunofuji",
-      "r": "Komusubi",
-      "rec": "5–10",
-      "kk": "MK"
-    },
-    {
-      "n": "Kotoshoho",
-      "r": "M1",
-      "rec": "5–7",
-      "kk": ""
-    },
-    {
-      "n": "Kotoeiho",
-      "r": "M1",
-      "rec": "5–10",
-      "kk": "MK"
-    },
-    {
-      "n": "Takayasu",
-      "r": "M2",
       "rec": "7–8",
       "kk": "MK"
     },
     {
       "n": "Yoshinofuji",
-      "r": "M2",
-      "rec": "9–6",
-      "kk": "KK"
-    },
-    {
-      "n": "Gonoyama",
-      "r": "M3",
-      "rec": "6–9",
+      "r": "Komusubi",
+      "rec": "7–8",
       "kk": "MK"
     },
     {
       "n": "Churanoumi",
-      "r": "M3",
-      "rec": "10–5",
-      "kk": "KK"
-    },
-    {
-      "n": "Takanosho",
-      "r": "M4",
-      "rec": "4–9",
+      "r": "Komusubi",
+      "rec": "4–11",
       "kk": "MK"
     },
     {
       "n": "Fujiryoga",
+      "r": "M1",
+      "rec": "9–6",
+      "kk": "KK"
+    },
+    {
+      "n": "Asanoyama",
+      "r": "M1",
+      "rec": "10–5",
+      "kk": "KK"
+    },
+    {
+      "n": "Ura",
+      "r": "M2",
+      "rec": "6–9",
+      "kk": "MK"
+    },
+    {
+      "n": "Fujiseiun",
+      "r": "M2",
+      "rec": "7–8",
+      "kk": "MK"
+    },
+    {
+      "n": "Hakunofuji",
+      "r": "M3",
+      "rec": "5–10",
+      "kk": "MK"
+    },
+    {
+      "n": "Takayasu",
+      "r": "M3",
+      "rec": "3–12",
+      "kk": "MK"
+    },
+    {
+      "n": "Takerufuji",
       "r": "M4",
+      "rec": "5–10",
+      "kk": "MK"
+    },
+    {
+      "n": "Daieisho",
+      "r": "M4",
+      "rec": "5–10",
+      "kk": "MK"
+    },
+    {
+      "n": "Gonoyama",
+      "r": "M5",
+      "rec": "8–7",
+      "kk": "KK"
+    },
+    {
+      "n": "Hiradoumi",
+      "r": "M5",
+      "rec": "4–11",
+      "kk": "MK"
+    },
+    {
+      "n": "Kotoshoho",
+      "r": "M6",
+      "rec": "8–7",
+      "kk": "KK"
+    },
+    {
+      "n": "Kotoeiho",
+      "r": "M6",
+      "rec": "7–2",
+      "kk": ""
+    },
+    {
+      "n": "Kinbozan",
+      "r": "M7",
+      "rec": "11–4",
+      "kk": "KK"
+    },
+    {
+      "n": "Wakamotoharu",
+      "r": "M7",
+      "rec": "13–2",
+      "kk": "KK"
+    },
+    {
+      "n": "Roga",
+      "r": "M8",
+      "rec": "10–5",
+      "kk": "KK"
+    },
+    {
+      "n": "Nishikifuji",
+      "r": "M8",
       "rec": "8–7",
       "kk": "KK"
     },
     {
       "n": "Oshoma",
-      "r": "M5",
-      "rec": "6–9",
-      "kk": "MK"
-    },
-    {
-      "n": "Roga",
-      "r": "M5",
-      "rec": "6–9",
-      "kk": "MK"
-    },
-    {
-      "n": "Asanoyama",
-      "r": "M6",
-      "rec": "10–5",
-      "kk": "KK"
-    },
-    {
-      "n": "Ichiyamamoto",
-      "r": "M6",
-      "rec": "4–11",
-      "kk": "MK"
-    },
-    {
-      "n": "Nishikifuji",
-      "r": "M7",
+      "r": "M9",
       "rec": "7–8",
       "kk": "MK"
     },
     {
-      "n": "Fujiseiun",
-      "r": "M7",
-      "rec": "9–6",
-      "kk": "KK"
+      "n": "Asakoryu",
+      "r": "M9",
+      "rec": "1–10",
+      "kk": "MK"
     },
     {
-      "n": "Hiradoumi",
-      "r": "M8",
-      "rec": "9–6",
-      "kk": "KK"
-    },
-    {
-      "n": "Takerufuji",
-      "r": "M8",
+      "n": "Oho",
+      "r": "M10",
       "rec": "9–6",
       "kk": "KK"
     },
     {
       "n": "Shishi",
-      "r": "M9",
-      "rec": "7–8",
-      "kk": "MK"
-    },
-    {
-      "n": "Ura",
-      "r": "M9",
-      "rec": "10–5",
-      "kk": "KK"
-    },
-    {
-      "n": "Oho",
       "r": "M10",
-      "rec": "7–8",
+      "rec": "0–11",
       "kk": "MK"
     },
     {
-      "n": "Kinbozan",
-      "r": "M10",
-      "rec": "9–6",
-      "kk": "KK"
-    },
-    {
-      "n": "Shodai",
-      "r": "M11",
-      "rec": "3–12",
-      "kk": "MK"
-    },
-    {
-      "n": "Wakamotoharu",
+      "n": "Takanosho",
       "r": "M11",
       "rec": "10–5",
       "kk": "KK"
-    },
-    {
-      "n": "Wakatakakage",
-      "r": "M12",
-      "rec": "—",
-      "kk": ""
     },
     {
       "n": "Asahakuryu",
-      "r": "M12",
-      "rec": "8–7",
+      "r": "M11",
+      "rec": "11–4",
       "kk": "KK"
     },
     {
-      "n": "Asakoryu",
-      "r": "M13",
+      "n": "Ichiyamamoto",
+      "r": "M12",
       "rec": "9–6",
       "kk": "KK"
     },
     {
       "n": "Abi",
+      "r": "M12",
+      "rec": "6–9",
+      "kk": "MK"
+    },
+    {
+      "n": "Asasuiryu",
+      "r": "M13",
+      "rec": "4–11",
+      "kk": "MK"
+    },
+    {
+      "n": "Toshinofuji",
       "r": "M13",
       "rec": "8–7",
       "kk": "KK"
     },
     {
-      "n": "Tobizaru",
+      "n": "Dewanoryu",
       "r": "M14",
-      "rec": "4–11",
-      "kk": "MK"
+      "rec": "8–7",
+      "kk": "KK"
     },
     {
-      "n": "Chiyoshoma",
+      "n": "Tokihayate",
       "r": "M14",
       "rec": "5–10",
       "kk": "MK"
     },
     {
-      "n": "Tokihayate",
+      "n": "Kitanowaka",
       "r": "M15",
-      "rec": "8–7",
-      "kk": "KK"
-    },
-    {
-      "n": "Asasuiryu",
-      "r": "M15",
-      "rec": "8–7",
-      "kk": "KK"
-    },
-    {
-      "n": "Wakanosho",
-      "r": "M16",
-      "rec": "—",
-      "kk": ""
-    },
-    {
-      "n": "Toshinofuji",
-      "r": "M16",
       "rec": "9–6",
       "kk": "KK"
     },
     {
-      "n": "Shonannoumi",
+      "n": "Tamawashi",
+      "r": "M15",
+      "rec": "10–5",
+      "kk": "KK"
+    },
+    {
+      "n": "Kyokukaiyu",
+      "r": "M16",
+      "rec": "8–7",
+      "kk": "KK"
+    },
+    {
+      "n": "Arashifuji",
+      "r": "M16",
+      "rec": "7–8",
+      "kk": "MK"
+    },
+    {
+      "n": "Daiseizan",
       "r": "M17",
       "rec": "3–12",
       "kk": "MK"
