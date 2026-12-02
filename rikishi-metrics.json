@@ -908,6 +908,60 @@
             "bashoCode": null,
             "day": null,
             "text": "OPEN FOR THE SCOREKEEPER EYE: whether the left shoulder is taped or guarded on the Day 1 Highlights, and whether the left-hand work looks like Nagoya or like September."
+          },
+          {
+            "basho": "Kyushu 2026",
+            "bashoCode": "26Ky",
+            "day": 14,
+            "text": "5 (Live, air 2026-11-21) [booth: Raja Pradhan]: RESTATEMENT, NOT NEW. 'The left shoulder injury from the November contest here in Fukuoka last year. He says he wants to put that all behind him.' Same announcer, same framing, thirteen days after the Day 1.5 entry above. Recorded as corroboration; nothing changed on the row."
+          },
+          {
+            "basho": "Kyushu 2026",
+            "bashoCode": "26Ky",
+            "day": 15,
+            "text": "5 (Live, air 2026-11-22) [booth: Hiro Morita]: A KYUJO IS NOW ATTACHED TO THIS ROW, AND IT IS THE FIRST ABSENCE EVER TIED TO THE SHOULDER."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "The booth, running his year: 'Onosato started out slow in 2026, only 10 and 5 in January. Zero wins, four losses, ELEVEN ABSENCES with his left shoulder injury in MARCH.' So the shoulder did not merely nag through 2026; it took him out of a tournament entirely."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THE RECORD FIGURE IS A BOOTH CLAIM AND IS FLAGGED, NOT ADOPTED. [verify] 0-4-11 for March 2026 against the Match Log, which reaches back to 2025-01-12 and therefore covers it. The INJURY ATTRIBUTION is the part that belongs to this row; the arithmetic belongs to the record surfaces."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "AND IT IS A CLEAN WORKED EXAMPLE for the Absences reconciliation: 0 + 4 + 11 = 15, which is exactly the shape that check is meant to enforce."
+          },
+          {
+            "basho": "Kyushu 2026",
+            "bashoCode": "26Ky",
+            "day": 15,
+            "text": "5 (Scorekeeper-adjacent, his own words): FIRST-PERSON ACCOUNT, WHICH THIS ROW HAS NEVER HAD. In the championship interview, asked about winning in Kyushu: 'Well, LAST YEAR I GOT INJURED and for SIX MONTHS I really struggled this year. Because of that, I really wanted to win the tournament here, and I'm really happy I was able to achieve that.'"
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "WHY THAT MATTERS MORE THAN ANOTHER BOOTH LINE. Every prior layer on this row is booth speculation or the scorekeeper's eye. This is the man himself confirming both the timing (last year, which matches the November 2025 dating) and the duration (six months of struggle), unprompted, and tying his motivation for this specific basho to it."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "IT ALSO CLOSES THE 'MORE MENTAL THAN PHYSICAL' THREAD, or at least complicates it. The Aki 1.5 read was that it had become mental. His own framing is of a six-month struggle he wanted to put behind him in the venue where it started, which is neither purely mental nor purely physical."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "NO PHYSICAL OBSERVATION AGAIN. Nothing on tape or guarding anywhere in the senshuraku broadcast. Status unchanged, Active."
           }
         ]
       }
@@ -1863,7 +1917,7 @@
       {
         "label": "Full",
         "his": 0.7,
-        "avg": 0.4,
+        "avg": 0.5,
         "n": "1 in 150 bouts"
       }
     ],
@@ -1943,7 +1997,7 @@
             "basho": null,
             "bashoCode": null,
             "day": null,
-            "text": "NEW ROW, NOT A LAYER, and the test is unambiguous. The carried row is 'Aonishiki - left foot/toe/ankle', which names a side. A right-side observation would make that row lie, so it splits. Same call as the Asakoryu side question at Aki D15, which also split on side, and the opposite of the Abi foot-vs-ankle question, which did not."
+            "text": "NEW ROW, NOT A LAYER, and the test is unambiguous. The carried row is 'Aonishiki - left foot/toe/ankle', which names a side. A right-side observation would make that row lie, so it splits."
           },
           {
             "basho": null,
@@ -1955,7 +2009,7 @@
             "basho": null,
             "bashoCode": null,
             "day": null,
-            "text": "THE SQUAT SAYS THE LEFT IS GENUINELY QUIET. Jennie: 'he is balanced on squats'. That is the instrument that has caught the left foot before tape ever did, and it is reading clean. So this is not a case of the left problem migrating or being mis-sided; it reads as a separate right-side issue on a man whose left side is currently behaving."
+            "text": "THE SQUAT SAYS THE LEFT IS GENUINELY QUIET. Jennie: 'he is balanced on squats'."
           },
           {
             "basho": null,
@@ -1967,7 +2021,7 @@
             "basho": null,
             "bashoCode": null,
             "day": null,
-            "text": "WATCH: whether this is one day of strapping or the start of something, and whether the left stays quiet while the right is loaded. If the left comes back while the right is taped, the two rows want reading together."
+            "text": "WATCH: whether this is one day of strapping or the start of something, and whether the left stays quiet while the right is loaded."
           },
           {
             "basho": null,
@@ -1979,13 +2033,13 @@
             "basho": null,
             "bashoCode": null,
             "day": null,
-            "text": "THE D2 WATCH ITEM HAS NOW RESOLVED THE OTHER WAY. It asked whether the left would stay quiet while the right was loaded. Today BOTH are taped, which is the first time since Day 4. So the two rows do want reading together, and the reading is still 'one foot at a time' rather than compensation, because each quiet spell has been a real quiet spell."
+            "text": "THE D2 WATCH ITEM HAS NOW RESOLVED THE OTHER WAY. Today BOTH are taped, the first time since Day 4. So the two rows do want reading together, and the reading is still 'one foot at a time' rather than compensation, because each quiet spell has been a real quiet spell."
           },
           {
             "basho": null,
             "bashoCode": null,
             "day": null,
-            "text": "THIS SIDE'S HISTORY IN ELEVEN DAYS: taped D2-D4, bare D5-D10, taped D11. Strapping that comes and goes on a roughly weekly cycle, with exactly one functional sign against it (the D5 squat deficit) and one unsided limp nearby."
+            "text": "THIS SIDE'S HISTORY IN ELEVEN DAYS: taped D2-D4, bare D5-D10, taped D11."
           },
           {
             "basho": null,
@@ -1997,7 +2051,7 @@
             "basho": "Kyushu 2026",
             "bashoCode": "26Ky",
             "day": 13,
-            "text": "THAT BOOTH LINE ABOVE WAS PUT HERE BY PASS 1 AND IT NAMES NO SIDE. Correcting the provenance rather than deleting the line. The booth said only 'the ankle'; this man has an open row on each foot; Pass 1 appended it to this one. That is a side assignment the source did not make, the same class as the Day 10 Kirishima limp. The line stays as a carried booth mention and establishes nothing about this side."
+            "text": "THAT BOOTH LINE ABOVE WAS PUT HERE BY PASS 1 AND IT NAMES NO SIDE. Correcting the provenance rather than deleting the line. The booth said only 'the ankle'; this man has an open row on each foot; Pass 1 appended it to this one. That is a side assignment the source did not make. The line stays as a carried booth mention and establishes nothing about this side."
           },
           {
             "basho": null,
@@ -2009,13 +2063,7 @@
             "basho": null,
             "bashoCode": null,
             "day": null,
-            "text": "26KyD13 (Scorekeeper Eye): HER RULING RANKS THE SIDES AND THIS IS THE LESSER ONE. 'for the record, AO's left foot is worse than his right, and probably will end up being chronic' (Jennie)."
-          },
-          {
-            "basho": null,
-            "bashoCode": null,
-            "day": null,
-            "text": "THAT SUPERSEDES THE DAY 2 FRAMING ON THIS ROW. Day 2 read the left as the side 'currently behaving' and treated this as the live problem. Eleven days later she has it the other way round: the left is the primary site, this one is secondary."
+            "text": "26KyD13 (Scorekeeper Eye): HER RULING RANKS THE SIDES AND THIS IS THE LESSER ONE. 'for the record, AO's left foot is worse than his right, and probably will end up being chronic' (Jennie). That supersedes the Day 2 framing, which had the left as the side currently behaving."
           },
           {
             "basho": null,
@@ -2027,31 +2075,91 @@
             "basho": null,
             "bashoCode": null,
             "day": null,
-            "text": "SO NATURE STAYS ACUTE AND THE STATUS IS MEANT TO OSCILLATE. Taped means Active, bare means Eased, and the cycling is this row's normal behaviour rather than evidence the classification is wrong. It is taped as of D11 and nothing today says otherwise, so Active stands."
+            "text": "SO NATURE STAYS ACUTE AND THE STATUS IS MEANT TO OSCILLATE. Taped means Active, bare means Eased, and the cycling is this row's normal behaviour rather than evidence the classification is wrong."
           },
           {
             "basho": null,
             "bashoCode": null,
             "day": null,
-            "text": "THE DISCRIMINATOR BETWEEN HIS TWO FOOT ROWS IS THE TAPE PATTERN, NOT THE SEVERITY AND NOT THE MECHANISM. Continuous strapping is what makes the left chronic. Intermittent strapping is what keeps this one acute. That is a cleaner test than anything in the promotion triggers, because it is observable every single day and needs no diagnosis, no named procedure and no recurrence argument."
+            "text": "THE DISCRIMINATOR BETWEEN HIS TWO FOOT ROWS IS THE TAPE PATTERN, NOT THE SEVERITY AND NOT THE MECHANISM. Continuous strapping is what makes the left chronic. Intermittent strapping is what keeps this one acute. Observable every single day, needs no diagnosis."
           },
           {
             "basho": null,
             "bashoCode": null,
             "day": null,
-            "text": "AND IT EXPLAINS WHY THE EARLIER READING OF THIS ROW KEPT FEELING UNSETTLED. The D2 entry justified Acute on a clean onset event, and the D11 entry then described a weekly on-off cycle as if that were a complication. Under her rule the cycle IS the classification rather than a problem with it."
+            "text": "BOTH SIDES HAVE REAL MECHANISMS: 'both have taken beatings on different days due to falls, throws, etc' (Jennie). Two sides each taking independent trauma on different days."
           },
           {
             "basho": null,
             "bashoCode": null,
             "day": null,
-            "text": "BOTH SIDES HAVE REAL MECHANISMS: 'both have taken beatings on different days due to falls, throws, etc' (Jennie). So the two rows are not one problem mis-sided, and not compensation. They are two sides each taking independent trauma on different days, which is what the one-foot-at-a-time reading already said and now has a cause behind it."
+            "text": "ONE RETRO ITEM FLAGGED RATHER THAN EDITED: under this rule the D5 to D10 bare spell should read Eased. Not changed, because a retroactive status edit is unreadable after the fact."
           },
           {
             "basho": null,
             "bashoCode": null,
             "day": null,
-            "text": "ONE RETRO ITEM FLAGGED RATHER THAN EDITED: under this rule the D5 to D10 bare spell should read Eased. Not changed, because a retroactive status edit is unreadable after the fact anyway for the reasons in punchlist item 14. Noted so the post-basho pass can decide whether to reconstruct it."
+            "text": "26KyD14 (Scorekeeper Eye): STATUS TO EASED. THE TAPE IS OFF. 'not a bad squat, only L ankle taped' (Jennie), B17 against Wakamotoharu."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "HER OWN RULE APPLIED MECHANICALLY, ONE DAY AFTER SHE WROTE IT. The right is bare, so the row eases. No judgment was required to get there, and that is the first status change on this project to move on a rule rather than on a read."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THE SQUAT BACKS IT. 'Not a bad squat' is the best-performing instrument on this project reading normal on the same day the strapping disappears."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "EASED, NOT DORMANT, DELIBERATELY. This row is expected to recur; it has already done so twice."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "26KyD15 (Scorekeeper Eye): BACK TO ACTIVE. TAPED AGAIN, ONE DAY LATER. 'right foot taped today, go figure' (Jennie), B19 against Kotozakura."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THE BARE SPELL LASTED EXACTLY ONE DAY, and her 'go figure' is the right reaction: it eased on Day 14 and came straight back on senshuraku."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THIS IS THE CYCLING MODEL WORKING, NOT FAILING, AND THAT IS WORTH BEING CLEAR ABOUT. A row that flips Active to Eased to Active across three days looks like churn, and under the old reading it would have been. Under her D13 rule the oscillation IS the classification: an acute whose strapping comes and goes is exactly what this row is, and a one-day bare spell is just a short trough in a pattern that has now run four spells."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "FULL HISTORY, FIFTEEN DAYS: taped D2-D4, bare D5-D10, taped D11-D13, bare D14, taped D15. Four taped spells, three bare. The cycle is real and it is not weekly - it has run four days, six days, three days, one day."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THAT ONE-DAY TROUGH IS THE MOST INFORMATIVE PART. Everything before it could be read as strapping a problem that flares and settles. A single bare day between two taped spells reads more like day-to-day management of a standing problem, which is an argument the LEFT row's 'continuous tape means chronic' logic might eventually extend here. Not acted on: she ruled Acute on D13 with the full pattern in view, and one more data point does not overturn her call."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "NO FUNCTIONAL SIGN TODAY. She reported the tape and nothing else about this side. Under carry-forward the Day 14 clean squat carries."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "CLOSES THE BASHO ACTIVE, which is the state it carries into the off-season DL and into the Hatsu Day 1 census. The first thing worth checking there is whether the tape is on or off, because under this row's own rule that single observation sets its status."
           }
         ]
       },
@@ -4377,13 +4485,13 @@
       {
         "label": "Full",
         "his": 1.5,
-        "avg": 0.4,
+        "avg": 0.5,
         "n": "2 in 135 bouts"
       },
       {
         "label": "Partial",
         "his": 0.7,
-        "avg": 0.2,
+        "avg": 0.3,
         "n": "1 in 135 bouts"
       }
     ],
@@ -10492,13 +10600,13 @@
       {
         "label": "Full",
         "his": 1,
-        "avg": 0.4,
+        "avg": 0.5,
         "n": "1 in 105 bouts"
       },
       {
         "label": "Partial",
         "his": 1,
-        "avg": 0.2,
+        "avg": 0.3,
         "n": "1 in 105 bouts"
       }
     ],
@@ -12893,7 +13001,14 @@
         }
       }
     },
-    "henka": [],
+    "henka": [
+      {
+        "label": "Full",
+        "his": 0.6,
+        "avg": 0.5,
+        "n": "1 in 172 bouts"
+      }
+    ],
     "injuries": [
       {
         "area": "head (concussion)",
@@ -14284,7 +14399,7 @@
       {
         "label": "Full",
         "his": 0.6,
-        "avg": 0.4,
+        "avg": 0.5,
         "n": "1 in 180 bouts"
       }
     ],
@@ -16308,7 +16423,7 @@
       {
         "label": "Full",
         "his": 0.6,
-        "avg": 0.4,
+        "avg": 0.5,
         "n": "1 in 180 bouts"
       }
     ],
@@ -18602,7 +18717,7 @@
       {
         "label": "Full",
         "his": 0.6,
-        "avg": 0.4,
+        "avg": 0.5,
         "n": "1 in 178 bouts"
       }
     ],
@@ -19808,6 +19923,58 @@
     "henka": [],
     "injuries": [
       {
+        "area": "RIGHT side — foot, ankle or knee, SITE UNRESOLVED",
+        "nature": [
+          "Acute"
+        ],
+        "status": "Active",
+        "source": [
+          "Scorekeeper Eye",
+          "Seen-in-bout"
+        ],
+        "condition": "Ichiyamamoto — right lower limb (limped off, site unresolved, 26KyD15)",
+        "firstBasho": null,
+        "chronicSafe": false,
+        "layers": [
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "26KyD15 (Scorekeeper Eye): Limped off after B2 v Kitanowaka. Right side, site unresolved between foot, ankle and knee."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "NEW ROW RATHER THAN A LAYER, BUT THE CALL IS GENUINELY CLOSE AND THE MERGE CONDITION IS WRITTEN HERE SO IT DOES NOT HAVE TO BE REDERIVED. His carried row reads 'Both knees; left elbow'. If this resolves to the right KNEE, it is a layer on that row and this one should be merged into it, because 'both knees' already covers the site and would not be made false. If it resolves to the right FOOT or ANKLE, neither is on any row he carries, so a separate row is correct."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "IT OPENS SEPARATE BECAUSE TWO OF THE THREE CANDIDATES NEED IT. Folding an unresolved right-side limp into a both-knees row would assert the knee, which is one of three guesses, and the existing row's Nature is Suspected chronic from Day 1 census tape with no mechanism. This has a mechanism and a date."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "NATURE IS ACUTE: a clean event on the final day, on a man whose carried rows are all census-tape chronics with no onset."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "NO MORE DAYS TO RESOLVE IT. This is senshuraku, so there is no next look. The side and site stay as recorded until he is next on a card, which under the carry-over rule means this row crosses the basho boundary open."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "[verify] SITE, at the Hatsu Day 1 census. Tape on the right foot, ankle or knee would settle it and would also settle whether this merges into the knees row."
+          }
+        ]
+      },
+      {
         "area": "Both knees; left elbow",
         "nature": [
           "Suspected chronic"
@@ -20543,7 +20710,48 @@
       }
     },
     "henka": [],
-    "injuries": [],
+    "injuries": [
+      {
+        "area": "Cheek — SIDE NOT RECORDED",
+        "nature": [
+          "Acute"
+        ],
+        "status": "Active",
+        "source": [
+          "Scorekeeper Eye",
+          "Seen-in-bout"
+        ],
+        "condition": "Toshinofuji — cheek (bleed, 26KyD14)",
+        "firstBasho": null,
+        "chronicSafe": false,
+        "layers": [
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "26KyD14 (Scorekeeper Eye): Bloody cheek, noticed after the bout. B1 v Dewanoryu."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "FACIAL BLEED CLASS, WHICH ON THIS PROJECT IS CHEAP BY DESIGN. Four opened across the basho before this one and every one closed inside two days. The expectation is that this goes Dormant at the Day 15 look unless something is still visible."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THE SAME CARD PRODUCED TWO OF THEM. Fujiryoga's right eye in B13 is the other, and that one has two independent sources. Worth noting that a single day produced two facial bleeds after a basho in which they arrived one at a time."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "NOTHING ON MECHANISM. She reported the blood, not how it happened, so no cause is recorded."
+          }
+        ]
+      }
+    ],
     "gate": {
       "curBashoCode": "26Ky",
       "crew": {
@@ -22821,7 +23029,14 @@
         }
       }
     },
-    "henka": [],
+    "henka": [
+      {
+        "label": "Partial",
+        "his": 0.7,
+        "avg": 0.3,
+        "n": "1 in 151 bouts"
+      }
+    ],
     "injuries": [
       {
         "area": "Both ankles",
@@ -23026,7 +23241,7 @@
       "basho": "Kyushu 2026"
     },
     "highestRank": "M16",
-    "photo": "https://prod-files-secure.s3.us-west-2.amazonaws.com/4fd1ade1-241f-811a-aad8-00032f89a35f/b4ee44ca-6d42-4711-8971-71ec783f7a65/Arashifuji.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466WU7AD4P5%2F20261201%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261201T110251Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGoaCXVzLXdlc3QtMiJHMEUCIDMReubAUUwJ0nUKUBHbSWtO7RbEkoonaDH2yh2sgdwfAiEA0erCb0nHgqCnrWUcwnxybGKlgf%2FUxGN6Qh%2FRlQIOXVEq%2FwMIMhAAGgw2Mzc0MjMxODM4MDUiDEskSDvSGyczHnJnLircA80eGwBWjGx0vsXP2s8waqg4%2Fo63Kf47iJtKpCYlSFD8kiAvPIJg4XBxMYKi4jRePOKyhPDHNZgAhAIYMakUOv991RzmdJruHMht6%2FYkgu2oRX%2B9SEi9PLESpEw%2Bg2Rn3JNnTBdHz3%2Fj4KXK6dNzlbCrQKirlzN0M1pNGVnzq2hRCyGDJS%2BV1wfp0sxly5V0RvDgYDOrpNh5uHJDhrHVHRWnU%2BTcPGMCyyCEZCq%2BFEUuBf5PeuP0EWa7p3hh3H7n01gjYybe9si0AvpSJfOylHauByYUHt4rWwAU5CB%2BwqwSI6HsTxGJbkRP47gEyS1qZ0j78WzYL0VL%2B2dKyGJgZIobX4CgqSpDj9PWk3zC%2Fkr98zMIra6vIkcAabeJkN6QKEMfNIAPn7vyxaOC7165rcm8YuBcoJ8mLuBiigf3fXqmSvA9IMkHUo0sszBCk23scOWWbYrohxObHoPF2r594qIcdydCipXwDAbyoISpexYcdATWApfPmZgnWlZKgl2cduJVIHGZ2zy0XY1ZFJxFDfLp%2B%2F3q%2FrNWSFzDotZk6cy%2F91koixHTCvxDIv0pol%2B7TVISu8z4MqlmUr0C%2FStPo7UMXbU2B6mfgWR%2FjoJnYPS%2FxFLl6Plm2jzagrOHMPyjutgGOqUBsPrRDYE4h0v8tFPNErQpTMnSM1fGoY21H8V2VoK3F%2FhNGwEWVczP0vSYZjT6uTD5v8iLYD%2FLE%2BpVkLynu5l7PZtjlkxkU4RCyTNTWrMlRTRqA3LtMtGC0Jcnc%2BiyUPo9t514NOr8VhVMv%2B20Wb3hCcwFpS2Auq08mf2CK2Cd6rNdHgc%2F01Y4v7hIP5MZsS%2Fmi4xCX9HPSnWxgGuYkhixCEEDv18M&X-Amz-Signature=aabe5172c20931ccbba7d23a7282d08f06a509d703404f1264ef7f22798bba17&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+    "photo": "https://prod-files-secure.s3.us-west-2.amazonaws.com/4fd1ade1-241f-811a-aad8-00032f89a35f/b4ee44ca-6d42-4711-8971-71ec783f7a65/Arashifuji.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466QAJXD6DB%2F20261202%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261202T131306Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCIH3wghCu2yvKt33AE2L%2Fdu85UDjc8by18Kf9GegIQQM3AiAiQnt7Hl6%2F8IuYotSrGvrgFt%2FjUC5%2FlG67urGHo2Rfeyr%2FAwhMEAAaDDYzNzQyMzE4MzgwNSIMyOo2gE53CtvfJ4KjKtwDLbcyWmgZ8J5POe5iCPIAi6kbZ9JboRxd2T4guPmSev%2B0wayLGc7%2F%2Fa%2BWlvuRRbUFxgpRH4Jn6LMPu9oT0AjDrd%2F3WEKipxv9WeG6vi5tDWcWmSrF0%2B0UXPyYafC%2BYsOr49ZVsbNt1QFx8CdZBhmqDKvXRWFu3OLab23QSBR1A%2BvOT3QlFvpyd1zER4aG8swylNBbe0hM6KIeYH%2BGipfv9c8n2dvKLzfsHgDQG0ELIHIza1RWd7ZwW%2B94agvysLVb8J84QkNlbMVcK2EH%2FKDhRmjxUY6W74Q9UR0iN74ucdLqzl39sBSHIXDCIWy7%2BU9HNFCqwNT%2FmIeoTMOWM26jqp%2FDVQClPhuVuxuGJT2FLgToz12ZzeLRAE5bA1gk37nnck5y6OdMF%2FOuTFxew6WKK2HqQt5vO01j9LCtYdI94ahPC48akFaD2LIanJAna3BYkdL%2FjEkw1XbC1FqGIcde8VKbHZpr3X0FtvFRxh7v7%2Feqtg9Mv0cEaARTTSuSiQ5UHrWTCYVxEgZfO%2FZeteJYmzA8l1%2FT1W9WN4j%2F1X14woMS6BxlUed7FHTsvoC3QK%2FEzo4NYEl9po80fkb9oaIP5qwggC1BxyDliKAcCNESb7B0USSniwwqYjhYo5sw34HA2AY6pgH3Iej8Bkwy7oXsbugQZ%2BUsPc6CNBJDRLbXNye801rOflBixEub2QGMInUHocG15eeM%2FCCh2kaYfSLh5Xs%2BJ2FV7KcFqGywCyxi5OzK3h0vz3C%2Bh9FFL8BuixRF9je0S0D1CScBB6jfAE0g%2By0QkNAfQmS30iPZRN1AUVcWuQdo42pSvB9yNm2qRk3csurY2%2BZMAEKA5%2BWR%2FK4RydvhsbFBEn%2BoBcpg&X-Amz-Signature=8d3d3d2b84856763613a2f85d0a700a63ea4d33ac7a1b823f194bc3ed1034f05&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
     "origin": {
       "city": "Fukuoka-ken",
       "country": "Kasuya-gun",
@@ -25431,7 +25646,7 @@
       {
         "label": "Full",
         "his": 0.7,
-        "avg": 0.4,
+        "avg": 0.5,
         "n": "1 in 136 bouts"
       }
     ],
@@ -25547,6 +25762,54 @@
             "bashoCode": null,
             "day": null,
             "text": "Kyushu2026D13: Hoshoryu at 6 and 6, troubled by the knee. Surprised he's still in. But here he is, determined to go the full 15. [booth, carrying]"
+          },
+          {
+            "basho": "Kyushu 2026",
+            "bashoCode": "26Ky",
+            "day": 14,
+            "text": "5 (booth: Raja Pradhan, GRAND SUMO LIVE): THE DAY 8.5 WATCH CONDITION RESOLVES. HE DID NOT WITHDRAW."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "The condition was written as: a withdrawal from here would mean something changed rather than a decision finally being made, so date it precisely if it comes. It never came. He fought Day 14 and was carded on Senshuraku, completing all fifteen days on the repaired knee."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THAT IS THE CLEANEST OUTCOME THIS ROW HAS PRODUCED, because the condition was written in advance rather than fitted afterwards. The question was framed on Day 5, narrowed on Day 8.5, and settled by what happened rather than by anyone's read."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "AND IT RESOLVES AGAINST THE STANDING SCOREKEEPER READ. Jennie's position, held since Day 5 and restated on Day 12, is that he withdraws once he is out of contention. He went out of contention and kept fighting. The mechanism is on the record and is not a guess: repeated discussions with Tatsunami Oyakata, and his own stated intent to compete to Senshuraku 'no matter win or lose' to show his resolve to keep fighting as a Yokozuna."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "WHAT THAT CHANGES AND WHAT IT DOES NOT. It does not make the earlier read wrong; it was a reasonable prior with real precedent behind it, four withdrawals since becoming Yokozuna. What it does is give this basho a counter-instance with a named cause, so the read should carry a caveat rather than stand unqualified."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THE EPISODE ADDS LITTLE ELSE, AND THAT IS WORTH SAYING. It restated the ligament surgery after the July tournament and the kyujo run, both already on this row and in Official Reason. The two smaller additions: the booth put the kyujo as May, July and September, and said he sat out from opening day for the first time since his pro debut."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "NO PHYSICAL OBSERVATION. Nothing about the knee itself, no tape, no guarding. Jennie answered the Day 13 flag with nothing visible. Status and Nature unchanged."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "COLOUR: the booth read him as emotional, close to tears, after securing his kachi-koshi the day before, and described him as looking very focused leaving the dohyo."
           }
         ]
       },
@@ -27771,7 +28034,66 @@
       }
     },
     "henka": [],
-    "injuries": [],
+    "injuries": [
+      {
+        "area": "Nose",
+        "nature": [
+          "Acute"
+        ],
+        "status": "Active",
+        "source": [
+          "Scorekeeper Eye",
+          "Booth mention"
+        ],
+        "condition": "Atamifuji — nose (bleed, 26KyD15)",
+        "firstBasho": "26Ky",
+        "chronicSafe": false,
+        "layers": [
+          {
+            "basho": "Kyushu 2026",
+            "bashoCode": "26Ky",
+            "day": 15,
+            "text": "BLEEDING FROM THE NOSE BEFORE THE BOUT, NOT AFTER, WITH A PLUG IN THE NOSTRIL."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "TWO SOURCES AND THEY ARE NOT THE SAME KIND. Booth (GRAND SUMO LIVE D15, Hiro Morita): 'Atami Fuji with a nose bleed, all of a sudden facing this crucial bout.' Scorekeeper: the plug."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THE PRE-BOUT TIMING IS WHAT MADE IT NOTABLE. The booth's own framing: 'this is nothing new though. We've seen Atami Fuji with a nose bleed before. In these matchups, usually it happens AFTER the match, after he fights his opponent, but he's having a hard time stopping his bleeding from his nose. Even before the match started.' It speculated pressure, in the bout that would decide whether he stayed in the championship race."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THE RECURRENCE CLAIM IS BOOTH-ONLY AND UNDATED, SO NATURE STAYS ACUTE. 'We've seen it before' with no dates and nothing in this record to check it against is not enough to open as chronic or suspected chronic. If a prior instance can be dated, this row should be revisited, because a recurring nosebleed is a different thing from a one-off knock."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "SETTING IS OFF-DOHYO, deliberately. It was bleeding before he fought, so whatever caused it did not happen in this bout."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "CLOSING QUESTION FOR THE KILL, AND IT CANNOT BE OBSERVED AWAY. Every other facial bleed this basho closed inside two days, five for five. This one opened on senshuraku, so there is no next day to close it on. Leaving it Active carries a one-day nosebleed into the off-season DL; closing it Dormant asserts a recovery nobody saw."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THE RECORD'S OWN PRECEDENT FAVOURS DORMANT: Dormant is explicitly defined here as 'not visible' rather than 'healed', which is exactly the honest state for this. Flagged for her call at the basho-end sweep rather than decided."
+          }
+        ]
+      }
+    ],
     "gate": {
       "curBashoCode": "26Ky",
       "crew": {
@@ -29378,6 +29700,83 @@
     },
     "henka": [],
     "injuries": [
+      {
+        "area": "Right eye / brow",
+        "nature": [
+          "Acute"
+        ],
+        "status": "Dormant",
+        "source": [
+          "Scorekeeper Eye",
+          "Seen-in-bout",
+          "Booth mention"
+        ],
+        "condition": "Fujiryoga — right eye (bleed, 26KyD14)",
+        "firstBasho": "26Ky",
+        "chronicSafe": false,
+        "layers": [
+          {
+            "basho": "Kyushu 2026",
+            "bashoCode": "26Ky",
+            "day": 14,
+            "text": "BLOODY RIGHT EYE. Scorekeeper and booth independently, both naming the right side."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "Booth (GRAND SUMO LIVE D14, Raja Pradhan): 'Fuji Ryoga, my Ashina one man, securing Kachikoshi, seems to be bleeding a little bit from the right eye after that dynamic explosive charge by Hakono Fuji.' Mechanism attributed to the opposing charge at the tachiai."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "SECOND FACIAL BLEED THIS BASHO FOR THIS MAN, after the D10 jawline bleed which is now Dormant. That makes him the only man with two, and it is worth watching whether that becomes a pattern rather than two unrelated knocks. A man whose game is hard pushing and thrusting takes the opponent's charge to the head more often than most."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "EXPECTED TO CLOSE FAST. The facial-bleed rule has held four times this basho, every one closing inside two days."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "AND THE DAY 15 EVIDENCE ALREADY POINTS THAT WAY: the senshuraku live broadcast covered him at length, including his promotion case, and never mentioned the eye. Confirm on the Day 15 look and close."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THE ONE-DAY-TAPE GAP APPLIES HERE TOO, as noted on his other row: the record cannot distinguish something that appears and goes in a day from something that persists, and a facial bleed is the purest example of the former."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "26KyD15 (Scorekeeper Eye): CLOSED. DORMANT. 'close the eye, one and done' (Jennie), B13 against Daieisho."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "ONE DAY. The shortest-lived row of the basho, and the fifth facial bleed to open and close inside two days. The rule is now five for five and can be treated as settled rather than provisional."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "DORMANT RATHER THAN EASED, AND THE DISTINCTION MATTERS HERE. Under the boundary she has twice drawn, Dormant means the item is OVER and Eased means still there and currently quiet. 'One and done' is as explicit a statement of over as the record gets, so this is the clean case for Dormant - unlike Aonishiki's right foot, which eased because it is expected back."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THE PREDICTION HELD. The Day 14 entry above called the close in advance off the senshuraku broadcast's silence about the eye. It closed exactly that way, which is a small vindication of reading an absence from a source that was talking about the man at length for other reasons."
+          }
+        ]
+      },
       {
         "area": "Jawline, side not recorded",
         "nature": [
@@ -31342,7 +31741,7 @@
       {
         "label": "Full",
         "his": 0.6,
-        "avg": 0.4,
+        "avg": 0.5,
         "n": "1 in 174 bouts"
       }
     ],
@@ -34535,7 +34934,7 @@
       {
         "label": "Partial",
         "his": 1.1,
-        "avg": 0.2,
+        "avg": 0.3,
         "n": "1 in 90 bouts"
       }
     ],
@@ -34625,6 +35024,48 @@
             "bashoCode": null,
             "day": null,
             "text": "THE NAME QUESTION IS NOW CLOSED BY INSTRUCTION. See the Scorekeeper Eye."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "26KyD14 (Scorekeeper Eye): SHE CHALLENGES THE DIAGNOSIS ITSELF, AND THE ROW SHOULD CARRY THAT. 'not sure if herneated discs in the neck is the right diagnosis, just dont see how he could have come back from that so quick, maybe lost in translation?' (Jennie)."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "THE CLINICAL INSTINCT IS SOUND. Six days from two herniated cervical discs with hand numbness to competitive makuuchi sumo is very fast for that diagnosis. Nothing about his return suggested a man managing a serious cervical problem."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "AND THE PROVENANCE IS EXACTLY WHERE IT SHOULD BE DOUBTED. Every statement of this diagnosis came from the SAME ASR PIPELINE reading the SAME booth, and that pipeline garbled his NAME on this very topic four separate times. If 'Kotoeiho' became 'Kotoajo' and then 'Kotoshoho' twice, a medical phrase in the same sentences is not safe either."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "TWO MENTIONS ARE NOT TWO SOURCES. The D10 and D12 booth lines have been treated as corroborating each other. They do not. Consistency across repetitions of the same source through the same transcription is one claim repeated, not independent confirmation, which is the principle this row already applies to the name and should apply equally to the diagnosis."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "WHY THIS MATTERS MORE THAN AN ORDINARY [verify]. The row TITLE and the AREA field both assert 'TWO HERNIATED DISCS' as fact about a real person's spine. That is precisely the thing the injury lane's fact-versus-inference discipline exists to prevent: a transcription artefact hardening into a medical claim on the permanent record."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "[verify] THE DIAGNOSIS, not just the name. What would settle it: the JSA kyujo filing, the Japanese-language reporting, or any official statement naming the condition. Until then the row is NOT changed unilaterally, but the claim should be read as booth-sourced and unconfirmed rather than established."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "IF IT DOES NOT HOLD UP, the fallback is a neck row with no named pathology, which is what the evidence actually supports: he was out six days with a neck problem and hand numbness. That much is safe; the disc count and the herniation are not."
           }
         ]
       },
@@ -35604,7 +36045,14 @@
         }
       }
     },
-    "henka": [],
+    "henka": [
+      {
+        "label": "Partial",
+        "his": 0.6,
+        "avg": 0.3,
+        "n": "1 in 180 bouts"
+      }
+    ],
     "injuries": [],
     "gate": {
       "curBashoCode": "26Ky",
@@ -36656,13 +37104,13 @@
       {
         "label": "Full",
         "his": 0.8,
-        "avg": 0.4,
+        "avg": 0.5,
         "n": "1 in 121 bouts"
       },
       {
         "label": "Partial",
         "his": 2.5,
-        "avg": 0.2,
+        "avg": 0.3,
         "n": "3 in 121 bouts"
       }
     ],
@@ -37665,7 +38113,7 @@
       {
         "label": "Partial",
         "his": 0.7,
-        "avg": 0.2,
+        "avg": 0.3,
         "n": "1 in 153 bouts"
       }
     ],
@@ -40917,7 +41365,7 @@
       {
         "label": "Full",
         "his": 1.1,
-        "avg": 0.4,
+        "avg": 0.5,
         "n": "2 in 175 bouts"
       }
     ],
@@ -41751,7 +42199,7 @@
       {
         "label": "Full",
         "his": 6.1,
-        "avg": 0.4,
+        "avg": 0.5,
         "n": "2 in 33 bouts"
       }
     ],
@@ -42607,7 +43055,54 @@
       }
     },
     "henka": [],
-    "injuries": [],
+    "injuries": [
+      {
+        "area": "Lower limb — SIDE UNRESOLVED",
+        "nature": [
+          "Acute"
+        ],
+        "status": "Active",
+        "source": [
+          "Scorekeeper Eye",
+          "Seen-in-bout"
+        ],
+        "condition": "Dewanoryu — limped off (side unresolved, 26KyD14)",
+        "firstBasho": null,
+        "chronicSafe": false,
+        "layers": [
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "26KyD14 (Scorekeeper Eye): Limped off after B1 v Toshinofuji."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "A LIMP IS HER OWN FLARE MARKER ON OTHER MEN, so it is not a soft observation. On Aonishiki a limp is one of exactly two things she treats as evidence of aggravation. Here there is no prior row for it to aggravate, so it opens as a fresh acute."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "NATURE IS ACUTE because there is a clean before and after: fourteen days with nothing visible, then a limp off the dohyo. That is an event, not census tape."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "WHAT WOULD SETTLE THE SIDE. Day 15 is the last look of the basho and he is carded in B3 against Takanosho. Tape appearing on one side, or a guarded shikiri squat, would do it. If nothing shows on Day 15 the standing activation rule sends an acute with nothing visible to Dormant, but note the open question on that boundary: she has twice chosen Eased over Dormant for an acute expected to recur, and a one-day knock on a rookie with no history is the clearest case for Dormant rather than Eased."
+          },
+          {
+            "basho": null,
+            "bashoCode": null,
+            "day": null,
+            "text": "[verify] WHICH SIDE, on the Day 15 look."
+          }
+        ]
+      }
+    ],
     "gate": {
       "curBashoCode": "26Ky",
       "crew": {
@@ -44035,7 +44530,14 @@
         }
       }
     },
-    "henka": [],
+    "henka": [
+      {
+        "label": "Full",
+        "his": 10.5,
+        "avg": 0.5,
+        "n": "2 in 19 bouts"
+      }
+    ],
     "injuries": [],
     "gate": {
       "curBashoCode": "26Ky",
