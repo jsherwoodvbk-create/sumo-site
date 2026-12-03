@@ -1,5 +1,5 @@
 // functions/api/app/_season.js — season leaderboard: pace-car scoring + 3-view aggregation.
-// Pure + dependency-free (Worker-safe).
+// Pure + dependency-free (Worker-safe), save the one import below.
 //
 // MODEL (locked 2026-08-26):
 //  • Within a basho, golf score (from _score.js) ranks the field — lowest wins.
@@ -10,14 +10,14 @@
 //    never crowned. Its number can coincide with a human's — it's a benchmark overlay.
 //
 // PARTICIPATION (added 2026-10-19): engagement streams join the season on the SAME flat 3/2/1.
-//  • Each basho the kill-skill tally awards 3/2/1 per stream (drinking game, Gumbai) by raw
-//    row count, locks it in the 🏅 Participation Points Notion DB (system of record), then
-//    bakes the per-member sum here as one PARTICIPATION entry (same way NAGOYA is baked).
+//  • Each basho the kill-skill tally awards 3/2/1 per stream (fantasy, drinking game, Gumbai) by
+//    raw row count / finish, locks it in the 🏅 Season Points Ledger (Notion, system of record),
+//    then gen-season-points.mjs bakes the per-member sum into _season-points.js, imported below.
 //  • Human-only — Gumbai the bot sits out these streams (it's the pace car elsewhere, not here).
 //  • Shows on every view: the per-basho scoreboard (Score + banzuke pts + participation + total)
-//    and the season totals (this-year + all-time). A participation point is a season point,
-//    the same flat weight as a banzuke grade.
-//  • Future (Ky26+): same append pattern, or read live from KV alongside picks.
+//    and the season totals (this-year + all-time). A participation point is a season point.
+
+import { PARTICIPATION } from './_season-points.js';
 
 export const PACE_KEY = 'gumbai';
 
@@ -55,15 +55,8 @@ export const AKI = {
   ],
 };
 
-// Participation points banked per basho (kill-skill tally → Notion → baked here).
-// points = per-member SUM across all streams that basho. Human keys only (Gumbai sits out).
-// Aki 2026 (locked 2026-10-19 in the 🏅 Participation Points DB):
-//   drinking game 3/2/1 → MJ 3, James 2, Sherry 1   (host ceded her point to Sherry)
-//   Gumbai        3/2/1 → Jennie 3, MJ 2             (James, Sherry 0 — didn't ask)
-//   sums → MJ 5, Jennie 3, James 2, Sherry 1
-export const PARTICIPATION = [
-  { bashoId: '202609', year: 2026, points: { mj: 5, jennie: 3, james: 2, sherry: 1 } },
-];
+// PARTICIPATION is imported at the top from _season-points.js (baked from the 🏅 Season Points
+// Ledger by gen-season-points.mjs). Do not re-add an inline copy here.
 
 function nameOf(key) { const r = ROSTER.find((r) => r.key === key); return r ? r.name : key; }
 export function isPace(key) { return key === PACE_KEY; }
@@ -105,56 +98,3 @@ function aggregate(completed, participation) {
       t.bashos += 1;
     }
   }
-  for (const p of (participation || [])) {
-    for (const key of Object.keys(p.points || {})) {
-      slot(key).part += p.points[key];
-    }
-  }
-  const rows = ROSTER.map((r) => {
-    const t = totals[r.key] || { grade: 0, part: 0, bashos: 0 };
-    return {
-      key: r.key, name: r.name, pace: !!r.pace,
-      points: t.grade + t.part,   // the season total — banzuke grade + participation
-      grade: t.grade, part: t.part,
-      bashos: t.bashos,
-    };
-  });
-  rows.sort((a, b) => b.points - a.points || a.name.localeCompare(b.name));
-  return rows;
-}
-
-// The three views from the season store (completed bashos, chronological order).
-export function seasonViews(completed) {
-  const latest = completed.length ? completed[completed.length - 1] : null;
-  const currentYear = latest ? latest.year : null; // "current season" = latest banked basho's year
-  // This-basho view carries that tournament's participation too, so it shows the full per-basho
-  // scoreboard: banzuke score + banzuke pts, participation, and the combined total that decides it.
-  const latestPart = latest ? (PARTICIPATION.find((p) => p.bashoId === latest.bashoId) || null) : null;
-  let tbRows = [];
-  if (latest) {
-    tbRows = latest.standings.map((s) => {
-      const part = (latestPart && !s.pace) ? (latestPart.points[s.key] || 0) : 0;
-      return Object.assign({}, s, { part: part, total: s.points + part });
-    });
-    if (latestPart) { // include members who banked participation but skipped the picks (golf = null)
-      const have = {};
-      for (const s of latest.standings) have[s.key] = true;
-      for (const key in latestPart.points) {
-        if (!have[key] && !isPace(key)) {
-          const p = latestPart.points[key];
-          tbRows.push({ key: key, name: nameOf(key), golf: null, pace: false, place: null, points: 0, part: p, total: p });
-        }
-      }
-    }
-  }
-  const thisBasho = latest ? {
-    basho: latest.basho, bashoId: latest.bashoId, year: latest.year, hasPart: !!latestPart, rows: tbRows,
-  } : null;
-  const yearList = completed.filter((b) => b.year === currentYear);
-  const partYear = PARTICIPATION.filter((p) => p.year === currentYear);
-  return {
-    thisBasho,
-    thisYear: { year: currentYear, rows: aggregate(yearList, partYear) },
-    allTime:  { rows: aggregate(completed, PARTICIPATION) },
-  };
-}
