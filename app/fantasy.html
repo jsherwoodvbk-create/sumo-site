@@ -267,7 +267,7 @@
     document.getElementById("scoreview").classList.remove("hidden-el");
     document.getElementById("intro").innerHTML='Every roster scores its wrestlers’ <b>wins minus losses</b>, added up, through the day you’ve watched. Rosters are locked; the teams are shown in full. Only the records fill in to your day.';
     var b=document.getElementById("banner"); b.className="banner locked";
-    b.innerHTML="● <b>Picks are locked.</b> "+(MAXDAY>0?"Running scores. Set how far you’ve watched.":"Teams are set. Bouts begin Day 1; scores post daily.");
+    b.innerHTML="● <b>Picks are locked.</b> "+((SCORES&&SCORES.champion)?("That’s a wrap on "+esc(CFG.basho||"the basho")+". Final rosters and scores below."):(MAXDAY>0?"Running scores. Set how far you’ve watched.":"Teams are set. Bouts begin Day 1; scores post daily."));
 
     if(!SCORES || !SCORES.scored){
       document.getElementById("strip").innerHTML="";
