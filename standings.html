@@ -190,7 +190,7 @@
     <p style="margin-top:8px"><b>The cup.</b> When you're caught up to the final day, the tournament champion (yusho) gets the &#127942; Emperor's Cup banner and a purple row. If a playoff decided it, the cup names the winner the tied records can't.</p>
   </footer>
 </div>
-<div class="gate" id="gate">
+<div class="gate hidden-el" id="gate">
   <div class="gatebox">
     <div class="flag">🚧</div>
     <h2>Aki 2026: mind the spoilers</h2>
@@ -303,7 +303,9 @@ const DATA=[{"name":"Hoshoryu","rank":"Yokozuna","rc":"yok","days":["w","w","l",
   document.getElementById("enter").onclick=()=>{thruDay=+daySel.value;render();document.getElementById("gate").classList.add("hidden-el");};
   document.getElementById("changeDay").onclick=()=>document.getElementById("gate").classList.remove("hidden-el");
   document.querySelectorAll("th.sortable").forEach(th=>{th.onclick=()=>{const k=th.dataset.key;if(sortKey===k)sortDir=-sortDir;else{sortKey=k;sortDir=_defDir[k];}render();};});
-  // Do NOT render until the viewer picks their watched day — table stays empty behind the gate (no spoilers).
+  // Between tournaments: Kyushu is complete and fully revealed. Default to the full 15 with the gate hidden.
+  // The day carry-over below still clamps to a lower watched day if the viewer set one (still catching up).
+  thruDay=MAX_DAY; render();
 </script>
 <!-- Day carry-over: honor the day set on the homepage guard. Paste this just BEFORE </body> in standings.html. -->
 <script>
