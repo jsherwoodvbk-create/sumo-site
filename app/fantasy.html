@@ -346,7 +346,10 @@
       if(!raw){ try{ raw=localStorage.getItem("ss_watched_day"); }catch(e){} }
       var n=parseInt(raw,10); if(n>=1) thruDay=n;
       fetch("/api/app/fantasy-scores",{headers:{Accept:"application/json"}}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;})
-        .then(function(d){ SCORES=d; MAXDAY=(d&&d.maxDay)||0; PACEKEY=(d&&d.paceCarKey)||"gumbai"; if(thruDay!=null) thruDay=Math.min(thruDay,MAXDAY); render(); });
+          .then(function(d){ SCORES=d; MAXDAY=(d&&d.maxDay)||0; PACEKEY=(d&&d.paceCarKey)||"gumbai";
+          if(thruDay!=null) thruDay=Math.min(thruDay,MAXDAY);
+          else if(d && d.champion && MAXDAY>0) thruDay=MAXDAY;  // between tournaments: finished basho shows full, no gate
+          render(); });
     }).catch(function(){ buildRungs(); render(); });
   }
   document.getElementById("save").onclick=save;
