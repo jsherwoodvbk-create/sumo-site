@@ -293,7 +293,9 @@ function buildGate(){var row=document.getElementById('gaterow');var h='';
 function initWatched(){buildBoard();buildGate();renderClosed();var d=null;
   try{var m=location.search.match(/[?&]d=(\d+)/);if(m)d=+m[1];}catch(e){}
   if(d===null){try{var s=localStorage.getItem(FAN_KEY);if(s!==null&&s!=='')d=+s;}catch(e){}}
-  if(d!==null){setCurrentDay(d+1);}else{openGate();}}
+  if(d!==null){setCurrentDay(d+1);}
+  else if(GAME.closed){current=TOTAL_DAYS;applyGate();show(1);}  // between basho: all days open, no gate
+  else{openGate();}}
 initWatched();
 </script>
 <script>
