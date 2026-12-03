@@ -88,10 +88,11 @@
           "25Hr",
           "25Nt",
           "25Ak",
-          "26Ak"
+          "26Ak",
+          "26Ky"
         ],
         "era": "career",
-        "pre": 3
+        "pre": 2
       }
     ],
     "story": {
@@ -13328,9 +13329,11 @@
         "jp": "Gino-sho",
         "en": "Technique",
         "count": 2,
-        "basho": [],
+        "basho": [
+          "26Ky"
+        ],
         "era": "career",
-        "pre": 2
+        "pre": 1
       },
       {
         "jp": "Yusho",
@@ -21943,9 +21946,11 @@
         "jp": "Kanto-sho",
         "en": "Fighting Spirit",
         "count": 2,
-        "basho": [],
+        "basho": [
+          "26Ky"
+        ],
         "era": "career",
-        "pre": 2
+        "pre": 1
       },
       {
         "jp": "Gino-sho",
@@ -23241,7 +23246,7 @@
       "basho": "Kyushu 2026"
     },
     "highestRank": "M16",
-    "photo": "https://prod-files-secure.s3.us-west-2.amazonaws.com/4fd1ade1-241f-811a-aad8-00032f89a35f/b4ee44ca-6d42-4711-8971-71ec783f7a65/Arashifuji.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466XGYQGKRL%2F20261202%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261202T174124Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIr%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJIMEYCIQCIa4WWa3nflCWirdd8MHMb%2F8MiQFUu%2BFUjkhWGuV%2BQmgIhAOxtQ%2Bqp2mxYdcpTELyg5dz9aX8f7wNEH5UNxW5QhxXVKv8DCFIQABoMNjM3NDIzMTgzODA1IgxzRZk%2BpmEkEnj8jj8q3APwZ55HG5iS%2BKIx3NPoJ1L5%2B%2FRTsI8pSA4JG2FPGOsCoFUACpkEEndNVtdLNR%2Fskzad6dB5wpWTZH9T8%2F1cSOlaStvF97oKIMeH6oybe2s%2BgigAPL1FdEuwfGig98BKK9ur9t5%2FuHU%2FUoopn1eqhgsHlFU3ZR3PCMXo1kzoDu93BCS%2F%2FUayA61i9qi2tw%2FCAjdatFQRTFF2nFWmaB%2F%2BQNiVLTog%2FVGRZ33NAvkMsdUZfkiQuWrhAeYkWh5jaIf7khDvYUzIOIIS7Uqbl%2FJ3sxFJFxzkxFtSDv8p%2BEntxpclcLq%2FwqdOgvVJ26DeDAQ%2BCmokGc3yDx4ZcT9OODiJZAMhGbj05o8JJYq9lcVKMEmKZdM5CzHkt64ji%2FRWu%2B6fNoWmdsH%2BWbgipPg6R39bTLdVTRMNyqzkHmtHCe0A%2Bw1nFUWkEiW1ofzLMiGvUVfxKex%2FiEBDLraMrcQU0oFW6kMMNe1TzUulCnCMQ8NCH1us2XVr33ANkzu2OmYibsHe877MgG0wxKbrJ9y4zOxpMPKoGe5UC7A8IyZTQFcn0bBhstcXYPyTUH%2Bt9WVE%2FzqR01roIEZpoaaFkBe7rqiDnQOA6CEm62QryWgr32KQYhrF1flme8OlJUr%2F0%2BWNozCmrcHYBjqkAW%2F2xiDZfHoqiEiuNw%2B6ddN2lzMS8cv41vb56yEk0ecnuvVJYnUca22quWGzL6EqAlpwxakrUQPC12PxefF53SCD%2F6lUQ1CQ4iAStfoBexm0NHA7TS1H9P7riclkw%2FzB2AU6pi3uhP3P7L7k01wYa5WP1e6PjloU0Z74%2FFRdqlZ0eEoL%2BgzOKQAHidrY2r8k2BkGB9v945sLQlMmJ5BUcN6Fn8sU&X-Amz-Signature=a7fa0b7574eea0ed2e2aac5d00d861f1fe4d5528ab58ea7450279e493a4a6e8d&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+    "photo": "https://prod-files-secure.s3.us-west-2.amazonaws.com/4fd1ade1-241f-811a-aad8-00032f89a35f/b4ee44ca-6d42-4711-8971-71ec783f7a65/Arashifuji.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466WH2ZUGAV%2F20261203%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261203T172627Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEKH%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCIGDGN6w8vBbiBUEUC5PtYuLSAiY3%2Fl%2Bl5SGL2HoiuMm9AiBVkVZ8%2BPlLJ6nl8qg2AlM8acZ%2Bs6y6Ft76Tw%2B72xXFlSr%2FAwhpEAAaDDYzNzQyMzE4MzgwNSIMRkHzwCwRPSqOc3hKKtwDlxFY8UvvaTZR5g%2Bvf4z2oZfNVoTrW0OedWyNdL2rgl4FMvP9bZ0twHWtf1cOqMezH6Dz0NfS29RnKXke4o6rOykcRn8gBaOItjOtK54Ff5qsts7FGfxSvx0WzRFDSZHD656jNeDJKM7mgGOgS4fS4lpEJadVQ41QduoPgBL6Yh4FgEsqXJL%2BYLZLplikv4Q9YS161oZqLkK23d%2BE3SuB5ayY5jazmjW0TeXG8deluf83vLcqI9mwFFQvNHWLWdLYgUx%2FwNCmPQHSaq42DZbpDjyOrLto%2B2VS6iaOeUNOMi5lWEs9OSUpX5SYpNRx4gp7WIoAAKsvaFgkoDZIz5LAkqK%2BDCoBC9DwO%2BbYQaSIltT16A%2F97ukEMX0ZocGev2Y1dFQMprAGLM20XcJkBSzoZX5umBRZQpGOcLqhgg1l6mUJYMbGKdPPNZDWY%2Fz6PjNHEsYnD92S7rEVDbPVCa%2BtQngKVCPKuaxV4Qlmz8Y%2FZDId2O5QWfC1PIjehWPPnGMvj6GwPffDiwxKXIi79XN%2BZUaDzwL6n0VANE%2BUGUTnfjTrbZLlGLUEGcgsJDsntRgMUi3ImtDRl5M3wqQgTh48xxXpYPTd%2FWKrdpGGvXmx5gxdm0zsiyumFDwnG88wrLHG2AY6pgGfkHJz4HMgBhbaFjP0uOahR8KfNkfZhJy2LfVBGspnhhgNA6EVW7Sr%2FNSE3TRiRbZkqUxKXlEQozQsicYmtJoEeTFD9RvU30C3s%2Fl%2F6FOdbde846ADf2D0G7jLZeAauhXRPeFill0AORxT3zrvO3Nbs1nMp76fWYmkliBCIq6%2FwOtrrMwkCOkpr45wFrCUWofUa38vBMn8DMK1OcP6dlSvApNs7vrL&X-Amz-Signature=fc2228a6bc74cb746ec76da4cb845fad20bb91eac52496cbbf67d7de0fa7f4f3&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
     "origin": {
       "city": "Fukuoka-ken",
       "country": "Kasuya-gun",
@@ -27217,9 +27222,11 @@
         "jp": "Shukun-sho",
         "en": "Outstanding Perf.",
         "count": 1,
-        "basho": [],
+        "basho": [
+          "26Ky"
+        ],
         "era": "career",
-        "pre": 1
+        "pre": 0
       },
       {
         "jp": "Kanto-sho",
@@ -35244,10 +35251,11 @@
         "en": "Fighting Spirit",
         "count": 3,
         "basho": [
-          "25Ht"
+          "25Ht",
+          "26Ky"
         ],
         "era": "career",
-        "pre": 2
+        "pre": 1
       },
       {
         "jp": "Gino-sho",
