@@ -98,3 +98,56 @@ function aggregate(completed, participation) {
       t.bashos += 1;
     }
   }
+  for (const p of (participation || [])) {
+    for (const key of Object.keys(p.points || {})) {
+      slot(key).part += p.points[key];
+    }
+  }
+  const rows = ROSTER.map((r) => {
+    const t = totals[r.key] || { grade: 0, part: 0, bashos: 0 };
+    return {
+      key: r.key, name: r.name, pace: !!r.pace,
+      points: t.grade + t.part,   // the season total — banzuke grade + participation
+      grade: t.grade, part: t.part,
+      bashos: t.bashos,
+    };
+  });
+  rows.sort((a, b) => b.points - a.points || a.name.localeCompare(b.name));
+  return rows;
+}
+
+// The three views from the season store (completed bashos, chronological order).
+export function seasonViews(completed) {
+  const latest = completed.length ? completed[completed.length - 1] : null;
+  const currentYear = latest ? latest.year : null; // "current season" = latest banked basho's year
+  // This-basho view carries that tournament's participation too, so it shows the full per-basho
+  // scoreboard: banzuke score + banzuke pts, participation, and the combined total that decides it.
+  const latestPart = latest ? (PARTICIPATION.find((p) => p.bashoId === latest.bashoId) || null) : null;
+  let tbRows = [];
+  if (latest) {
+    tbRows = latest.standings.map((s) => {
+      const part = (latestPart && !s.pace) ? (latestPart.points[s.key] || 0) : 0;
+      return Object.assign({}, s, { part: part, total: s.points + part });
+    });
+    if (latestPart) { // include members who banked participation but skipped the picks (golf = null)
+      const have = {};
+      for (const s of latest.standings) have[s.key] = true;
+      for (const key in latestPart.points) {
+        if (!have[key] && !isPace(key)) {
+          const p = latestPart.points[key];
+          tbRows.push({ key: key, name: nameOf(key), golf: null, pace: false, place: null, points: 0, part: p, total: p });
+        }
+      }
+    }
+  }
+  const thisBasho = latest ? {
+    basho: latest.basho, bashoId: latest.bashoId, year: latest.year, hasPart: !!latestPart, rows: tbRows,
+  } : null;
+  const yearList = completed.filter((b) => b.year === currentYear);
+  const partYear = PARTICIPATION.filter((p) => p.year === currentYear);
+  return {
+    thisBasho,
+    thisYear: { year: currentYear, rows: aggregate(yearList, partYear) },
+    allTime:  { rows: aggregate(completed, PARTICIPATION) },
+  };
+}
