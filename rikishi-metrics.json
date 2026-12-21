@@ -253,6 +253,11 @@
           "v": 1,
           "r": "Y",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 1,
+          "r": "Y"
         }
       ]
     },
@@ -1317,6 +1322,11 @@
           "v": 2,
           "r": "O",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 2,
+          "r": "O"
         }
       ]
     },
@@ -3008,6 +3018,11 @@
           "v": 2,
           "r": "O",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 2,
+          "r": "O"
         }
       ]
     },
@@ -3970,6 +3985,11 @@
           "v": 3,
           "r": "S",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 4,
+          "r": "K"
         }
       ]
     },
@@ -5111,6 +5131,11 @@
           "v": 4,
           "r": "K",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 9,
+          "r": "M5"
         }
       ]
     },
@@ -6214,6 +6239,11 @@
           "v": 5,
           "r": "M1",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 3,
+          "r": "S"
         }
       ]
     },
@@ -7456,6 +7486,11 @@
           "v": 6,
           "r": "M2",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 8,
+          "r": "M4"
         }
       ]
     },
@@ -8438,11 +8473,6 @@
       "from": "from Juryo",
       "points": [
         {
-          "b": "Hts10",
-          "v": 25,
-          "r": "Ms"
-        },
-        {
           "b": "Hru10",
           "v": 25,
           "r": "Ms"
@@ -8981,6 +9011,11 @@
           "v": 7,
           "r": "M3",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 16,
+          "r": "M12"
         }
       ]
     },
@@ -10120,6 +10155,11 @@
           "v": 8,
           "r": "M4",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 12,
+          "r": "M8"
         }
       ]
     },
@@ -11333,6 +11373,11 @@
           "v": 9,
           "r": "M5",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 15,
+          "r": "M11"
         }
       ]
     },
@@ -12430,6 +12475,11 @@
           "v": 10,
           "r": "M6",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 9,
+          "r": "M5"
         }
       ]
     },
@@ -13841,6 +13891,11 @@
           "v": 11,
           "r": "M7",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 4,
+          "r": "K"
         }
       ]
     },
@@ -14554,7 +14609,7 @@
       "current": "M8",
       "basho": "Kyushu 2026"
     },
-    "highestRank": "M5",
+    "highestRank": "M3",
     "photo": "/img/portraits/roga.jpg",
     "origin": {
       "city": "Russia",
@@ -14922,6 +14977,11 @@
           "v": 12,
           "r": "M8",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 7,
+          "r": "M3"
         }
       ]
     },
@@ -15875,6 +15935,11 @@
           "v": 13,
           "r": "M9",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 14,
+          "r": "M10"
         }
       ]
     },
@@ -16886,6 +16951,11 @@
           "v": 14,
           "r": "M10",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 23,
+          "r": "J"
         }
       ]
     },
@@ -18174,6 +18244,11 @@
           "v": 15,
           "r": "M11",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 10,
+          "r": "M6"
         }
       ]
     },
@@ -19376,6 +19451,11 @@
           "v": 16,
           "r": "M12",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 13,
+          "r": "M9"
         }
       ]
     },
@@ -20222,7 +20302,7 @@
       "current": "M13",
       "basho": "Kyushu 2026"
     },
-    "highestRank": "M13",
+    "highestRank": "M11",
     "photo": "/img/portraits/toshinofuji.jpg",
     "origin": {
       "city": "Mongolia",
@@ -20395,6 +20475,11 @@
           "v": 17,
           "r": "M13",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 15,
+          "r": "M11"
         }
       ]
     },
@@ -21219,6 +21304,11 @@
           "v": 18,
           "r": "M14",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 23,
+          "r": "J"
         }
       ]
     },
@@ -21978,11 +22068,6 @@
       "from": "from Juryo",
       "points": [
         {
-          "b": "Hts10",
-          "v": 11,
-          "r": "M7"
-        },
-        {
           "b": "Hru10",
           "v": 8,
           "r": "M4"
@@ -22517,6 +22602,11 @@
           "v": 19,
           "r": "M15",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 14,
+          "r": "M10"
         }
       ]
     },
@@ -23246,7 +23336,7 @@
       "basho": "Kyushu 2026"
     },
     "highestRank": "M16",
-    "photo": "https://prod-files-secure.s3.us-west-2.amazonaws.com/4fd1ade1-241f-811a-aad8-00032f89a35f/b4ee44ca-6d42-4711-8971-71ec783f7a65/Arashifuji.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB4662OCCLIJA%2F20261220%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261220T193111Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEDsaCXVzLXdlc3QtMiJGMEQCIGXaQ4LQTNpsRi2YD%2FR%2BLs9uvRcwo22W8VUila%2F%2FmP1VAiB5vCPATK93OO3R9hpjEZeu2qaoV%2Ft0YSfZe9iajrG7%2FyqOBAgDEAAaDDYzNzQyMzE4MzgwNSIMAuMa%2Fzv9X33K6jeNKusDTo%2BWoYsVl3HJnaKypVkpkdyGjp1p7pxeNlAlOzqSPMKuwORwnqceCQ0o2qYtgMnWZNoRd%2BJHo2bv69QpxuklFA8cHg%2BT%2FbQQF0dmYzf1JVF1x7wYfK8uKdu2pvmbPMTXWurb%2FVzfqhAa%2Bt%2BCP93f08cacz8FKwkr7KcMHcwdu43Br2XQBRFM0iJTN3WSz1et9BbDspGf3%2B4nKq9j7IwjEYXEXj%2FQ4oviYYPcnwYoSxFlY%2BhnozxkTKgLlRVEMSR64NHDqauAdqbUpjWGpBK31iBTFR7I7E%2Bylb8EiaKBxK1L3JOyLx0w%2BZNU0h1Hc5StLSn6XqARbKrvF1NTL%2BEt%2Bwar08qxjp9Z6hwXuifh%2B5okvJxDDQ6JB6NzqftIf9oAr9LhOu0fp8rabm9o2fCsKOYfI3eRbshcnguuqhCI3TJWhygepZrOvZkrGgfPnf9FSXunsZiD7Z2qJbZJHZ%2FEDYgZg3YiyftdTd0ub9SZlwR8pYWAvhbH1b3L0lTFDiDQ6ZU%2B5zw7Z4SCJ1CQ9gbWdGkAW4EZzB7L8WD7OAERrjTe9SSLPbMP7ddNZQU%2BkZBzxKTLUsP2JaiRzP0UOOET3RE4VjofqSqzx9hHrM9DpQvgjn6tfOsBq3wTKp7rsVaZF3IQG74jdkSD1SwwwtKg2QY6lwFGZSIXiDMc%2B8uYGGHG4YEydDSwFkzG%2BI%2BHBZ8jy%2FlRtt2vzQIg5fx1wasi8%2F5ft3zMfRMUt6FMW4Dj7jkSc%2BbgB1qZBSA2nGSsbwwqCTE%2BmSixaOXX5rABMUGBSMwppxKIq8yLdAVKRwYnZ1cg4E0n2tU1Cr7Jhv1zLkIr1xDlq8W%2BRCD25dwnU0Y9%2BtfzqQTwXG57BNk3&X-Amz-Signature=83ff96b13b151670041a3d1959ec91ad2ecb5a8e6499b1a5ca77bc0065cd6b35&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject&x-notion-signing-id=b802468cd412eb32&x-notion-source=api",
+    "photo": "https://prod-files-secure.s3.us-west-2.amazonaws.com/4fd1ade1-241f-811a-aad8-00032f89a35f/b4ee44ca-6d42-4711-8971-71ec783f7a65/Arashifuji.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466RVKMXX7M%2F20261221%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261221T012602Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEEAaCXVzLXdlc3QtMiJIMEYCIQDXd4%2BQhseG%2B5RKcJ1U1pge86gDmSHWIfHjgRO395f0ywIhAJyQ6OKD7Hhvu6Pn2siL6EmOQ1PeNNR0d1%2FYZZrg%2F5nqKo4ECAgQABoMNjM3NDIzMTgzODA1IgzXZLCzSkyZlWrNuasq6wPJ4%2BJGppkAlnNnWivkQGCMjcDdgLWyVDj31SaJozaG6izk4ElQEhpZ9DwLDzTrzSPYDch8Kq3hSXI5MBU7w8v%2FDhcmNUxSlrZtkbjHKCrqvKaNFlsTXw6RLdruaXnrMELWYCKcwgsusZMGydMoh2MkzDxy673dWiYjVSvhwPBj0J8J%2B0%2FPL3mTv0vzbSpdHG9HxLOwZJqEokA9mVrNzUw0vKuKKdBUlHTfjqQT%2FXNgm%2BuVUjfHbcI%2BHzrO1yJspDzPsbliJ0CHsny3SPtycuoqaro%2Bg2ZgbdBdCIfaFH4a4QRjAEhIMjPWwi4s8cGmSuLz%2BPJGgcvzPTvQkCRLiJLTJ3u8rWYmsR%2F6L2IV6H%2Bu%2FPdgcd%2FSCYtKbJkjPGmEkRz8ORdAyRAhXVR%2BXMPaEzDXM%2FQxO8Ih4NVmxw4fCHE9YZVjUCaUIQpHZC6UpheVUm73Eul3YdTzL5Z%2FgWjvYQRslMmrghjU14boh98%2FBCNGT%2BE51pJLddwYqGPXg72p5UDt5Be8lJopnli4qD%2F%2BIw1HLCljw%2FYvnMsWemFdakg4lFXoo6ykXE1sGnQ6BAzixTMOU2IP1ZiozGb6U4OYx%2B3rM2QDmatgk1er%2B8Yp2QOFtt4fmpbJVd7xUcJaZ%2BGwSget1jJ%2F3cnw1IN0ITCgxaHZBjqVATYZKnMSv8Hz%2Fe22AL4nQ5hNi8yWiEGS9%2FSO%2FhEnw%2BEjDd7aflVPggFx8m4fgYGyG34%2FUWz64lx2hLq7VfXInXJSYxWtOSgXk5hDW7JSNvhotAf6f2eqEoqSbnBfJ45lVSb6Z0vkjL6EYJs0uJEPeiqeABHBlmeBuKn6F2JvoW1JAFIY0oX5AsPcmfH79LuhaTsu1XmD&X-Amz-Signature=6f092d13d511e5c7a9e7cc577e3b420ef5966022d37181a764fffaf969b01ba2&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject&x-notion-signing-id=11506f04d154d692&x-notion-source=api",
     "origin": {
       "city": "Fukuoka-ken",
       "country": "Kasuya-gun",
@@ -23423,6 +23513,11 @@
           "v": 20,
           "r": "M16",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 20,
+          "r": "M16"
         }
       ]
     },
@@ -24068,6 +24163,11 @@
           "v": 21,
           "r": "M17",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 23,
+          "r": "J"
         }
       ]
     },
@@ -25065,6 +25165,11 @@
           "v": 1,
           "r": "Y",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 1,
+          "r": "Y"
         }
       ]
     },
@@ -26450,6 +26555,11 @@
           "v": 2,
           "r": "O",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 2,
+          "r": "O"
         }
       ]
     },
@@ -27488,6 +27598,11 @@
           "v": 3,
           "r": "S",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 3,
+          "r": "S"
         }
       ]
     },
@@ -28429,6 +28544,11 @@
           "v": 4,
           "r": "K",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 5,
+          "r": "M1"
         }
       ]
     },
@@ -29308,6 +29428,11 @@
           "v": 5,
           "r": "M1",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 5,
+          "r": "M1"
         }
       ]
     },
@@ -30260,6 +30385,11 @@
           "v": 6,
           "r": "M2",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 6,
+          "r": "M2"
         }
       ]
     },
@@ -31197,6 +31327,11 @@
           "v": 7,
           "r": "M3",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 10,
+          "r": "M6"
         }
       ]
     },
@@ -32623,6 +32758,11 @@
           "v": 8,
           "r": "M4",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 13,
+          "r": "M9"
         }
       ]
     },
@@ -33626,6 +33766,11 @@
           "v": 9,
           "r": "M5",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 7,
+          "r": "M3"
         }
       ]
     },
@@ -34549,6 +34694,11 @@
           "v": 10,
           "r": "M6",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 12,
+          "r": "M8"
         }
       ]
     },
@@ -35190,7 +35340,7 @@
       "current": "M7",
       "basho": "Kyushu 2026"
     },
-    "highestRank": "M3",
+    "highestRank": "M2",
     "photo": "/img/portraits/kinbozan.jpg",
     "origin": {
       "city": "Kazakhstan",
@@ -35481,6 +35631,11 @@
           "v": 11,
           "r": "M7",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 6,
+          "r": "M2"
         }
       ]
     },
@@ -36596,6 +36751,11 @@
           "v": 12,
           "r": "M8",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 11,
+          "r": "M7"
         }
       ]
     },
@@ -37646,6 +37806,11 @@
           "v": 13,
           "r": "M9",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 23,
+          "r": "J"
         }
       ]
     },
@@ -38742,6 +38907,11 @@
           "v": 14,
           "r": "M10",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 11,
+          "r": "M7"
         }
       ]
     },
@@ -39493,7 +39663,7 @@
       "current": "M11",
       "basho": "Kyushu 2026"
     },
-    "highestRank": "M8",
+    "highestRank": "M4",
     "photo": "/img/portraits/asahakuryu.jpg",
     "origin": {
       "city": "Mongolia",
@@ -39721,6 +39891,11 @@
           "v": 15,
           "r": "M11",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 8,
+          "r": "M4"
         }
       ]
     },
@@ -40827,6 +41002,11 @@
           "v": 16,
           "r": "M12",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 19,
+          "r": "M15"
         }
       ]
     },
@@ -41836,6 +42016,11 @@
           "v": 17,
           "r": "M13",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 23,
+          "r": "J"
         }
       ]
     },
@@ -42409,7 +42594,7 @@
       "current": "M14",
       "basho": "Kyushu 2026"
     },
-    "highestRank": "M14",
+    "highestRank": "M13",
     "photo": "/img/portraits/dewanoryu.jpg",
     "origin": {
       "city": "Mongolia",
@@ -42715,6 +42900,11 @@
           "v": 18,
           "r": "M14",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 17,
+          "r": "M13"
         }
       ]
     },
@@ -43217,7 +43407,7 @@
       "current": "M15",
       "basho": "Kyushu 2026"
     },
-    "highestRank": "M14",
+    "highestRank": "M12",
     "photo": "/img/portraits/kitanowaka.jpg",
     "origin": {
       "city": "Yamagata-ken",
@@ -43538,6 +43728,11 @@
           "v": 19,
           "r": "M15",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 16,
+          "r": "M12"
         }
       ]
     },
@@ -43995,7 +44190,7 @@
       "current": "M16",
       "basho": "Kyushu 2026"
     },
-    "highestRank": "M16",
+    "highestRank": "M14",
     "photo": "/img/portraits/kyokukaiyu.jpg",
     "origin": {
       "city": "Mongolia",
@@ -44186,6 +44381,11 @@
           "v": 20,
           "r": "M16",
           "cur": true
+        },
+        {
+          "b": "Hts27",
+          "v": 18,
+          "r": "M14"
         }
       ]
     },
